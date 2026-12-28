@@ -4,6 +4,8 @@ A local, read-only workspace that records EUR/USD quotes from a MetaTrader 5 dem
 
 It never places an order. The connector contains no trade calls, and every decision record has `action = NONE`.
 
+![A live quote being crossed out when the connection drops](docs/images/demo.gif)
+
 ![Today page with a fresh synthetic quote and connection details](docs/images/today.png)
 
 *Screenshots use the built-in synthetic feed.*
